@@ -1,0 +1,9 @@
+{
+    "name": "WaveRush",
+    "version_number": "0.1.0",
+    "website_url": "https://github.com/darkharasho/stonewards-wave-rush",
+    "description": "Hurries enemy waves along: the next group spawns as soon as you clear the field, and long gaps are capped. Optional hard mode spawns the whole wave at once. Host only.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305"
+    ]
+}

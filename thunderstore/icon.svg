@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#4a3a2a"/>
+      <stop offset="1" stop-color="#17120d"/>
+    </radialGradient>
+    <linearGradient id="streak" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f3c46b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#f3c46b" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="skull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8e2d6"/>
+      <stop offset="1" stop-color="#9a9184"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="36" fill="url(#bg)"/>
+  <ellipse cx="140" cy="206" rx="92" ry="14" fill="#0d0a07" opacity="0.6"/>
+  <!-- speed streaks -->
+  <rect x="22" y="92" width="96" height="8" rx="4" fill="url(#streak)"/>
+  <rect x="10" y="124" width="110" height="10" rx="5" fill="url(#streak)"/>
+  <rect x="30" y="158" width="88" height="8" rx="4" fill="url(#streak)"/>
+  <!-- charging enemy skulls, back to front -->
+  <g opacity="0.45" transform="translate(150 70) scale(0.6)">
+    <path d="M0 40 a40 40 0 1 1 80 0 v22 h-14 v14 h-52 v-14 h-14z" fill="url(#skull)"/>
+    <circle cx="24" cy="40" r="10" fill="#17120d"/><circle cx="56" cy="40" r="10" fill="#17120d"/>
+  </g>
+  <g opacity="0.7" transform="translate(170 110) scale(0.7)">
+    <path d="M0 40 a40 40 0 1 1 80 0 v22 h-14 v14 h-52 v-14 h-14z" fill="url(#skull)"/>
+    <circle cx="24" cy="40" r="10" fill="#17120d"/><circle cx="56" cy="40" r="10" fill="#17120d"/>
+  </g>
+  <g transform="translate(116 100)">
+    <path d="M0 40 a40 40 0 1 1 80 0 v22 h-14 v14 h-52 v-14 h-14z" fill="url(#skull)"/>
+    <circle cx="24" cy="40" r="11" fill="#17120d"/><circle cx="56" cy="40" r="11" fill="#17120d"/>
+    <path d="M36 54 l4 -8 l4 8z" fill="#17120d"/>
+    <path d="M22 62 v10 M34 62 v10 M46 62 v10 M58 62 v10" stroke="#17120d" stroke-width="3"/>
+  </g>
+</svg>
